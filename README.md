@@ -2,6 +2,16 @@
 
 **A conditional argument via synthetic arithmetic cohomology (SAC) · Awaiting independent review**
 
+## A log-squared window for residual irreducibility
+
+**Proposed conjecture and conditional argument, 29 December 2026.** Fix an absolutely irreducible $q$-adic reference representation with rational Frobenius traces of polynomial height. Can a reducible mod $\ell$ representation of the same dimension match almost all its first traces in a single interval $[Y,2Y]$, with $Y$ as small as $C(\log\ell)^2$? The conjecture predicts a positive proportion of discrepancies, under fixed bounds on ramification and residue degree. The competing residual representation may vary with the interval.
+
+[Conjecture, proof outline and prior work](trace-separation.md) · [中文条件性证明](contact-transfer.md) · [整像代数与变动底域](integral-rank.md)
+
+The local algebra argument proves that equality of the two trace ranks at a single prime forces actual semisimplicity on every stable lattice of a semisimple characteristic-zero representation. The arithmetic argument for cofinite equality remains conditional.
+
+## Earlier argument for compatible systems
+
 [中文主文](contact-rank.md) · [早期的例外素数估计](square-root-bound.md) · [Contact checks](check_contact.py) · [Spectral checks](check_spectra.py)
 
 Can a compatible system lose an absolutely irreducible constituent upon reduction at infinitely many primes, even if those primes have density zero? The [main note](contact-rank.md) proposes a way to detect a rank drop at a single coefficient prime.
@@ -49,11 +59,12 @@ The [earlier note](square-root-bound.md) gives a separate conditional square-roo
 
 ## Reproduce the finite checks
 
-Run both scripts with Python 3.8 or later. They use only the standard library.
+Run all three scripts with Python 3.8 or later. They use only the standard library.
 
 ~~~sh
 python3 check_contact.py
 python3 check_spectra.py
+python3 check_transfer.py
 ~~~
 
-The scripts test small trace tables, prime-power kernels, 192 finite-dimensional block matrices and several reflection-group identities. They do not construct SAC sections or verify the arithmetic arguments. The mathematical drafts and scripts were developed with AI assistance.
+The scripts test small trace tables, prime-power kernels, 192 finite-dimensional block matrices, 4096 row-deletion patterns, finite groups, separation of prime powers and several reflection-group identities. They do not construct SAC sections or verify the arithmetic arguments. The mathematical drafts and scripts were developed with AI assistance.
