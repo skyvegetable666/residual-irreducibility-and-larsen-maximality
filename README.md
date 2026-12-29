@@ -11,7 +11,7 @@ Can a compatible system lose an absolutely irreducible constituent upon reductio
 Let $T_\ell$ be a semisimple system of fixed dimension over a number field $F$, with integer Frobenius power traces independent of $\ell$ and satisfying the growth and ramification hypotheses in Sections 1 and 8. For $g,h$ in the absolute Galois group of $F$, put
 
 $$
-M_\ell(h,g)=\mathrm{tr}\, T_\ell(g^{-1}h).
+M_\ell(h,g)=\mathrm{tr}\ T_\ell(g^{-1}h).
 $$
 
 The proposed conclusion is that for every sufficiently large prime $\ell$,
